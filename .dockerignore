@@ -1,0 +1,18 @@
+# Lokalni podaci (uploadi korisnika, poslati emailovi) NIKAD ne ulaze u sliku.
+.data
+dist
+node_modules
+.next
+.git
+.github
+.env
+.env*
+!.env.example
+test-results
+playwright-report
+coverage
+tests
+*.md
+!README.md
+Dockerfile
+docker-compose.yml

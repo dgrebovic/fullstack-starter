@@ -1,0 +1,16 @@
+{
+  "name": "organizations",
+  "description": "Organizacije, uloge (owner/admin/member) i pozivnice (Better Auth plugin).",
+  "removable": true,
+  "dependsOn": [
+    "email",
+    "jobs"
+  ],
+  "paths": [
+    "src/app/(app)/organizations",
+    "src/app/accept-invitation",
+    "tests/e2e/organizations.spec.ts",
+    "tests/integration/organizations.test.ts"
+  ],
+  "env": []
+}

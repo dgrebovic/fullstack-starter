@@ -1,0 +1,19 @@
+{
+  "name": "monitoring",
+  "description": "Praćenje grešaka (Sentry), aktivno samo uz SENTRY_DSN.",
+  "removable": true,
+  "dependsOn": [],
+  "paths": [
+    "src/instrumentation-client.ts",
+    "tests/unit/monitoring.test.ts"
+  ],
+  "env": [
+    "SENTRY_DSN",
+    "NEXT_PUBLIC_SENTRY_DSN",
+    "SENTRY_ENVIRONMENT",
+    "SENTRY_TRACES_SAMPLE_RATE",
+    "SENTRY_AUTH_TOKEN",
+    "SENTRY_ORG",
+    "SENTRY_PROJECT"
+  ]
+}

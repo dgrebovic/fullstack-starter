@@ -1,0 +1,18 @@
+{
+  "name": "billing",
+  "description": "Stripe pretplate: checkout, portal, idempotentni webhook-ovi, provera plana.",
+  "removable": true,
+  "dependsOn": [],
+  "paths": [
+    "src/app/(app)/billing",
+    "src/app/api/webhooks/stripe",
+    "tests/integration/billing.test.ts",
+    "tests/unit/billing.test.ts",
+    "tests/helpers/stripe.ts"
+  ],
+  "env": [
+    "STRIPE_SECRET_KEY",
+    "STRIPE_WEBHOOK_SECRET",
+    "STRIPE_PRICE_ID"
+  ]
+}

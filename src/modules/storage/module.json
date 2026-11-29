@@ -1,0 +1,25 @@
+{
+  "name": "storage",
+  "description": "Upload fajlova direktno u storage (lokalni disk ili S3/R2/MinIO) preko potpisanih URL-ova.",
+  "removable": true,
+  "dependsOn": [],
+  "paths": [
+    "src/app/(app)/files",
+    "src/app/api/storage",
+    "tests/e2e/files.spec.ts",
+    "tests/integration/files.test.ts",
+    "tests/unit/storage.test.ts"
+  ],
+  "env": [
+    "STORAGE_DRIVER",
+    "STORAGE_LOCAL_DIR",
+    "S3_BUCKET",
+    "S3_REGION",
+    "S3_ENDPOINT",
+    "S3_ACCESS_KEY_ID",
+    "S3_SECRET_ACCESS_KEY",
+    "S3_FORCE_PATH_STYLE",
+    "UPLOAD_MAX_BYTES",
+    "UPLOAD_ALLOWED_TYPES"
+  ]
+}

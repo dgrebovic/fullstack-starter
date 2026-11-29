@@ -1,0 +1,17 @@
+{
+  "name": "jobs",
+  "description": "Pozadinski poslovi: inline drajver ili pg-boss red sa workerom i cron-om.",
+  "removable": false,
+  "reason": "Auth emailovi idu kroz red poslova. Za rad bez workera koristi JOBS_DRIVER=inline.",
+  "dependsOn": [
+    "email"
+  ],
+  "paths": [
+    "src/worker.ts",
+    "scripts/build-worker.mjs",
+    "tests/integration/jobs.test.ts"
+  ],
+  "env": [
+    "JOBS_DRIVER"
+  ]
+}

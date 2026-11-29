@@ -1,0 +1,13 @@
+{
+  "name": "rate-limit",
+  "description": "Ograničenje broja zahteva za auth endpointe i tRPC procedure (memorija ili baza).",
+  "removable": true,
+  "dependsOn": [],
+  "paths": [
+    "tests/integration/rate-limit.test.ts"
+  ],
+  "env": [
+    "RATE_LIMIT_ENABLED",
+    "RATE_LIMIT_DRIVER"
+  ]
+}

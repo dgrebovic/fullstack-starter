@@ -1,0 +1,14 @@
+{
+  "name": "email",
+  "description": "Slanje emailova (console za razvoj, Resend za produkciju) i šabloni.",
+  "removable": false,
+  "reason": "Auth (potvrda emaila, reset lozinke) i pozivnice zavise od njega. Zameni provajdera umesto uklanjanja.",
+  "dependsOn": [],
+  "paths": [],
+  "env": [
+    "EMAIL_PROVIDER",
+    "EMAIL_FROM",
+    "RESEND_API_KEY",
+    "EMAIL_OUTBOX_DIR"
+  ]
+}

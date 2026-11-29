@@ -1,0 +1,14 @@
+{
+  "name": "realtime",
+  "description": "Događaji uživo preko SSE + Postgres LISTEN/NOTIFY.",
+  "removable": true,
+  "dependsOn": [],
+  "paths": [
+    "src/app/api/realtime",
+    "tests/e2e/realtime.spec.ts",
+    "tests/integration/realtime.test.ts"
+  ],
+  "env": [
+    "REALTIME_ENABLED"
+  ]
+}
