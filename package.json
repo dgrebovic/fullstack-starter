@@ -71,7 +71,7 @@
     "@vitest/coverage-v8": "^5.1.0",
     "drizzle-kit": "^0.31.4",
     "esbuild": "^0.28.2",
-    "eslint": "^9.23.0",
+    "eslint": "^10.15.0",
     "eslint-config-next": "^15.2.3",
     "eslint-plugin-drizzle": "^0.2.3",
     "postcss": "^8.5.3",
